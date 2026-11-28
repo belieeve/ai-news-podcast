@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>ChatGPTがパソコンに最初から入る？OpenAIとAppleの訴訟バトル＆Googleの3D生成AIまで朝の最新トレンドまとめ</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAIがAppleを反訴と報道、企業秘密や取引先への圧力めぐり対立激化
+・Anthropicの報告書が話題に、トップダウン型のAI導入が現場の抵抗を招くリスク
+・レノボの法人向けPCにChatGPTプリインストール報道、OpenAIがクレジット提供か
+・Gemini 4 Neonを活用した5分未満の本格3D制作事例がクリエイター界隈で話題
+・海外ポッドキャスト『Brain Science』解説、結果を出す人は「ゼロより2分」で動く</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261129_daily.mp3" length="12288044" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261129_daily</guid>
+      <pubDate>Sun, 29 Nov 2026 06:32:10 +0900</pubDate>
+      <itunes:duration>12:47</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAIがAppleを反訴と報道、企業秘密や取引先への圧力めぐり対立激化
+・Anthropicの報告書が話題に、トップダウン型のAI導入が現場の抵抗を招くリスク
+・レノボの法人向けPCにChatGPTプリインストール報道、OpenAIがクレジット提供か
+・Gemini 4 Neonを活用した5分未満の本格3D制作事例がクリエイター界隈で話題
+・海外ポッドキャスト『Brain Science』解説、結果を出す人は「ゼロより2分」で動く</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>ChatGPTに新モデル「GPT-6.2」登場！ShopifyのAI爆売れ＆OpenAIがApple反訴の激震トレンド</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1125,28 +1147,6 @@ https://creativecommons.org/licenses/by/4.0/
 ・AIが代わりに買い物を進める「エージェンティック・コマース」が話題に
 ・AIエージェントに買い物を頼んだら手羽先10kgが届いちゃった笑える実証実験
 ・海外ポッドキャスト『Modern Wisdom』：自己啓発500個を12個に整理した『12 Levers』</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>2026秋アニメ全まとめ＆ChatGPTプロンプト神記号の噂を徹底解説！</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・【2026秋アニメまとめ】話題作90作品以上を一挙チェック
-・【OpenAIの動向】安全性研究者3名の解雇を巡る報道
-- Anthropic「Claude Haiku 5.5」とMistral AIの新モデル発表
-・【Plugbot】専門家の目を再現する画像解析AIエージェント登場
-・【ChatGPT活用法】プロンプトで公式が推奨する記号のコツ</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261011_daily.mp3" length="11278893" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261011_daily</guid>
-      <pubDate>Sun, 11 Oct 2026 09:04:26 +0900</pubDate>
-      <itunes:duration>11:44</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・【2026秋アニメまとめ】話題作90作品以上を一挙チェック
-・【OpenAIの動向】安全性研究者3名の解雇を巡る報道
-- Anthropic「Claude Haiku 5.5」とMistral AIの新モデル発表
-・【Plugbot】専門家の目を再現する画像解析AIエージェント登場
-・【ChatGPT活用法】プロンプトで公式が推奨する記号のコツ</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
