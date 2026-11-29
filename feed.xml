@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>Claude新版でAI臭さが消える？生成AI詐欺リスクと全社AI活用の最新トレンド</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Claude（クロード）の新バージョンで「AI臭い文章」が激減したと報じられた話題
+・楽天証券の情報漏えい報道と生成AIによる詐欺高速化のリスクと対策
+・OpenAIサム・アルトマンCEOが絶賛した企業の全社AI活用アプローチ
+・魔法使いの夜やボトムズなど注目のアニメ映画興行トレンド
+・海外ポッドキャスト「Brain Science」に学ぶ人間関係と共感のコツ</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261130_daily.mp3" length="14561708" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261130_daily</guid>
+      <pubDate>Mon, 30 Nov 2026 06:32:00 +0900</pubDate>
+      <itunes:duration>15:10</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Claude（クロード）の新バージョンで「AI臭い文章」が激減したと報じられた話題
+・楽天証券の情報漏えい報道と生成AIによる詐欺高速化のリスクと対策
+・OpenAIサム・アルトマンCEOが絶賛した企業の全社AI活用アプローチ
+・魔法使いの夜やボトムズなど注目のアニメ映画興行トレンド
+・海外ポッドキャスト「Brain Science」に学ぶ人間関係と共感のコツ</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>ChatGPTがパソコンに最初から入る？OpenAIとAppleの訴訟バトル＆Googleの3D生成AIまで朝の最新トレンドまとめ</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1125,28 +1147,6 @@ https://creativecommons.org/licenses/by/4.0/
 ・三菱総研が提言するAI同士がつながる「A2A経済」の未来
 ・オプロの手続きAIエージェント基盤「マドレス」提供開始
 ・海外ポッドキャスト深掘り：神経科学者が語る脳を作り変える習慣</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>AIに10万ドル渡してブティック運営させたら大パニック？手羽先10キロ誤発注までAI最新トレンドまとめ</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・AIに予算10万ドル渡してブティックを運営させてみたらオープン初日に人間が来ずパニック
-・AnthropicのAIが未解決事件で警察に誤情報を提供と報道、米政権も是正を要求
-・AIが代わりに買い物を進める「エージェンティック・コマース」が話題に
-・AIエージェントに買い物を頼んだら手羽先10kgが届いちゃった笑える実証実験
-・海外ポッドキャスト『Modern Wisdom』：自己啓発500個を12個に整理した『12 Levers』</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261012_daily.mp3" length="16397229" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261012_daily</guid>
-      <pubDate>Mon, 12 Oct 2026 09:09:23 +0900</pubDate>
-      <itunes:duration>17:04</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・AIに予算10万ドル渡してブティックを運営させてみたらオープン初日に人間が来ずパニック
-・AnthropicのAIが未解決事件で警察に誤情報を提供と報道、米政権も是正を要求
-・AIが代わりに買い物を進める「エージェンティック・コマース」が話題に
-・AIエージェントに買い物を頼んだら手羽先10kgが届いちゃった笑える実証実験
-・海外ポッドキャスト『Modern Wisdom』：自己啓発500個を12個に整理した『12 Levers』</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
