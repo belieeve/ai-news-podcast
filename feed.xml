@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>OpenAIやAnthropicがAIの進化延期を発表？映画ちいかわ受賞と心の整え方まで話題まとめ</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAIとAnthropicが次世代AIモデル開発の延期と安全上限を提案
+・AIエージェントの誤送金リスクと銀行の「自己責任」警告
+・映画ちいかわが報知映画賞作品賞を受賞し興行収入192億円突破
+・Anthropicの企業調査でAI導入による採用抑制の兆候が判明
+・海外ポッドキャスト『Brain Science』に学ぶ「心の調子の整え方」</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261201_daily.mp3" length="14544428" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261201_daily</guid>
+      <pubDate>Tue, 01 Dec 2026 06:32:07 +0900</pubDate>
+      <itunes:duration>15:08</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAIとAnthropicが次世代AIモデル開発の延期と安全上限を提案
+・AIエージェントの誤送金リスクと銀行の「自己責任」警告
+・映画ちいかわが報知映画賞作品賞を受賞し興行収入192億円突破
+・Anthropicの企業調査でAI導入による採用抑制の兆候が判明
+・海外ポッドキャスト『Brain Science』に学ぶ「心の調子の整え方」</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>Claude新版でAI臭さが消える？生成AI詐欺リスクと全社AI活用の最新トレンド</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1125,28 +1147,6 @@ https://creativecommons.org/licenses/by/4.0/
 ・AIが勝手に買い物する時代へ？博報堂が挑むエージェンティックコマース
 ・メタの新AI「Muse」が急浮上！ChatGPTを追うSNS王者の狙い
 ・【海外ポッドキャスト】心臓専門医が語る「ストレスへの立ち直り力」と日常のオフ</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>映画ちいかわ興収179億突破＆メタ新AI発表！脳を変える習慣も紹介</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・映画ちいかわ興行収入179億円突破、動員1200万人超えの大ヒット
-・メタが新AI「Muse Wonder」提供開始、上位モデルの性能に注目
-・三菱総研が提言するAI同士がつながる「A2A経済」の未来
-・オプロの手続きAIエージェント基盤「マドレス」提供開始
-・海外ポッドキャスト深掘り：神経科学者が語る脳を作り変える習慣</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261013_daily.mp3" length="12996909" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261013_daily</guid>
-      <pubDate>Tue, 13 Oct 2026 16:54:07 +0900</pubDate>
-      <itunes:duration>13:32</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・映画ちいかわ興行収入179億円突破、動員1200万人超えの大ヒット
-・メタが新AI「Muse Wonder」提供開始、上位モデルの性能に注目
-・三菱総研が提言するAI同士がつながる「A2A経済」の未来
-・オプロの手続きAIエージェント基盤「マドレス」提供開始
-・海外ポッドキャスト深掘り：神経科学者が語る脳を作り変える習慣</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
