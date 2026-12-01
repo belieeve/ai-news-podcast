@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>OpenAIの2026年450億ドル現金消費報道＆AWS「Amazon Ergo」公開</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAI：2026年の現金消費が450億ドルに達する見通しと資金調達の報道
+・Google：人間の手を介さず侵入するAI自動攻撃の脅威に関する調査報道
+・出光興産：プラント稼働率向上へ分散データを集約しAIエージェントと協働を発表
+・AWS：開発者向けオープンウェイト推論モデル「Amazon Ergo」を速報公開
+・Brain Science：臨床心理士が語る人間関係を深める「尊重と共感」の技術</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261202_daily.mp3" length="15529388" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261202_daily</guid>
+      <pubDate>Wed, 02 Dec 2026 06:31:59 +0900</pubDate>
+      <itunes:duration>16:10</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAI：2026年の現金消費が450億ドルに達する見通しと資金調達の報道
+・Google：人間の手を介さず侵入するAI自動攻撃の脅威に関する調査報道
+・出光興産：プラント稼働率向上へ分散データを集約しAIエージェントと協働を発表
+・AWS：開発者向けオープンウェイト推論モデル「Amazon Ergo」を速報公開
+・Brain Science：臨床心理士が語る人間関係を深める「尊重と共感」の技術</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>OpenAIやAnthropicがAIの進化延期を発表？映画ちいかわ受賞と心の整え方まで話題まとめ</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1125,28 +1147,6 @@ https://creativecommons.org/licenses/by/4.0/
 ・FigmaのAIエージェントが一般提供開始、デザイン業務の自動化へ
 ・法人向けAIに最新モデル続々、OpenAIのGPT-6シリーズ提供開始
 ・海外ポッドキャスト深掘り：少林寺の師が教える心のモヤを晴らす4ステップ「RAIN」</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>OpenAIに盗聴器？激震の社内事件とメタ新AI＆豪雨対策テック</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・OpenAIの会議室に盗聴器？FBIが元従業員を逮捕・起訴と現地報道
-・突然のゲリラ豪雨を先回り！JR東日本らが挑む「鉄道気象AI」
-・AIが勝手に買い物する時代へ？博報堂が挑むエージェンティックコマース
-・メタの新AI「Muse」が急浮上！ChatGPTを追うSNS王者の狙い
-・【海外ポッドキャスト】心臓専門医が語る「ストレスへの立ち直り力」と日常のオフ</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261014_daily.mp3" length="17079597" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261014_daily</guid>
-      <pubDate>Wed, 14 Oct 2026 09:04:28 +0900</pubDate>
-      <itunes:duration>17:47</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・OpenAIの会議室に盗聴器？FBIが元従業員を逮捕・起訴と現地報道
-・突然のゲリラ豪雨を先回り！JR東日本らが挑む「鉄道気象AI」
-・AIが勝手に買い物する時代へ？博報堂が挑むエージェンティックコマース
-・メタの新AI「Muse」が急浮上！ChatGPTを追うSNS王者の狙い
-・【海外ポッドキャスト】心臓専門医が語る「ストレスへの立ち直り力」と日常のオフ</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
