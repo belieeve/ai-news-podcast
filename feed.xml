@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>ChatGPTの新機能Dotsが開放＆ゴジラモノクロ版のバズとAI時代の即スマホアゲアプデ術</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・ChatGPT（OpenAIが自発型エージェント「Dots」をPlusユーザーに開放）
+・カナダ政府ファイル流出報道（AI時代の脆弱性とスマホ・PCアプデの注意点）
+・Apple（求人情報から判明？AIチャットボット経由でのハードウェア販売検討か）
+・ゴジラ-1.0（全世界興収200億円超ヒット作のモノクロ版が話題）
+・Brain Science（海外ポッドキャスト深掘り：関係をこわさない会話術と尊重の技術）</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261203_daily.mp3" length="10922540" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261203_daily</guid>
+      <pubDate>Thu, 03 Dec 2026 02:34:25 +0900</pubDate>
+      <itunes:duration>11:22</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・ChatGPT（OpenAIが自発型エージェント「Dots」をPlusユーザーに開放）
+・カナダ政府ファイル流出報道（AI時代の脆弱性とスマホ・PCアプデの注意点）
+・Apple（求人情報から判明？AIチャットボット経由でのハードウェア販売検討か）
+・ゴジラ-1.0（全世界興収200億円超ヒット作のモノクロ版が話題）
+・Brain Science（海外ポッドキャスト深掘り：関係をこわさない会話術と尊重の技術）</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>OpenAIの2026年450億ドル現金消費報道＆AWS「Amazon Ergo」公開</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1125,28 +1147,6 @@ https://creativecommons.org/licenses/by/4.0/
 - メタのAIエージェント「ミューズ」発表で金融株が急落？
 ・生成AI導入で撃沈する企業に共通する「6つの落とし穴」
 ・【海外ポッドキャスト】スマホに奪われた集中力を取り戻す「初期設定」見直し術</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>ちいかわ映画の快進撃＆YouTubeコメントにGIF機能？最新AI事情も</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・映画「ちいかわ」大ヒットに見る東宝の好調とエンタメビジネスの視点
-・YouTubeのコメント欄にGIF画像投稿機能が登場か、SNSで話題沸騰
-・FigmaのAIエージェントが一般提供開始、デザイン業務の自動化へ
-・法人向けAIに最新モデル続々、OpenAIのGPT-6シリーズ提供開始
-・海外ポッドキャスト深掘り：少林寺の師が教える心のモヤを晴らす4ステップ「RAIN」</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261015_daily.mp3" length="17095341" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261015_daily</guid>
-      <pubDate>Thu, 15 Oct 2026 08:35:55 +0900</pubDate>
-      <itunes:duration>17:48</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・映画「ちいかわ」大ヒットに見る東宝の好調とエンタメビジネスの視点
-・YouTubeのコメント欄にGIF画像投稿機能が登場か、SNSで話題沸騰
-・FigmaのAIエージェントが一般提供開始、デザイン業務の自動化へ
-・法人向けAIに最新モデル続々、OpenAIのGPT-6シリーズ提供開始
-・海外ポッドキャスト深掘り：少林寺の師が教える心のモヤを晴らす4ステップ「RAIN」</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
