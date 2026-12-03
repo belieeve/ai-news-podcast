@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>AnthropicがAIモデル学習を延期？セキュリティ修正とAI時代の買い物最新トレンド</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Anthropic、次期AIモデルの学習を最低6週間延期し社内セキュリティ1万8,000件超を修正
+・ITmedia報道、AIエージェントを乗っ取る「プロンプトインジェクション」の手口と身を守る対策
+・MetaのAIツール「Muse」がホリデー商戦で活躍、Shopify注文7倍増の一方でAmazonはブロック報道
+・JetBのAI面接サービスが採用AIエージェントと連携、採用選考の効率化が進む
+・海外ポッドキャスト『Brain Science』心理学者Elisha Goldstein博士に学ぶ「いまに気づく練習」</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261204_daily.mp3" length="12902060" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261204_daily</guid>
+      <pubDate>Fri, 04 Dec 2026 07:06:37 +0900</pubDate>
+      <itunes:duration>13:26</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Anthropic、次期AIモデルの学習を最低6週間延期し社内セキュリティ1万8,000件超を修正
+・ITmedia報道、AIエージェントを乗っ取る「プロンプトインジェクション」の手口と身を守る対策
+・MetaのAIツール「Muse」がホリデー商戦で活躍、Shopify注文7倍増の一方でAmazonはブロック報道
+・JetBのAI面接サービスが採用AIエージェントと連携、採用選考の効率化が進む
+・海外ポッドキャスト『Brain Science』心理学者Elisha Goldstein博士に学ぶ「いまに気づく練習」</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>ChatGPTの新機能Dotsが開放＆ゴジラモノクロ版のバズとAI時代の即スマホアゲアプデ術</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1125,28 +1147,6 @@ https://creativecommons.org/licenses/by/4.0/
 ・JAPAN AI、Webブラウザ上で作業する「ブラウザアシスタント」正式版を提供開始
 ・快手、動画生成AI「Kling 4.0」を正式リリース
 ・curl 8.23.0公開、Claudeが見つけたHTTP/2の脆弱性を修正</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>鬼滅のヒットからChatGPT新音声＆メタAI衝撃まで毎朝のトレンド解説</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・『鬼滅の刃』歴代1位の記録とヒットの背景
-・ChatGPTに「GPT-Live-1.1」登場！13の新音声と自然なアクセント
-- メタのAIエージェント「ミューズ」発表で金融株が急落？
-・生成AI導入で撃沈する企業に共通する「6つの落とし穴」
-・【海外ポッドキャスト】スマホに奪われた集中力を取り戻す「初期設定」見直し術</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261016_daily.mp3" length="14804781" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261016_daily</guid>
-      <pubDate>Fri, 16 Oct 2026 08:30:47 +0900</pubDate>
-      <itunes:duration>15:25</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・『鬼滅の刃』歴代1位の記録とヒットの背景
-・ChatGPTに「GPT-Live-1.1」登場！13の新音声と自然なアクセント
-- メタのAIエージェント「ミューズ」発表で金融株が急落？
-・生成AI導入で撃沈する企業に共通する「6つの落とし穴」
-・【海外ポッドキャスト】スマホに奪われた集中力を取り戻す「初期設定」見直し術</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
