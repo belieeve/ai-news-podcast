@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>OpenAIが収益優先へシフトか＆映画『VIVANT』初日興収17億円突破の裏側</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAI：株式公開（IPO）を視野にユーザー数拡大から収益優先へシフトと報道
+・F5：AIエージェントの誤動作を防ぐセキュリティ企業Zenityを約1,120億円で買収へ
+・NEC：AIツール「Claude Code」を活用した業務システム刷新サービスを発表
+・映画『VIVANT』：初日興行収入17億円を記録し歴代1位のロケットスタート
+・海外ポッドキャスト：NASAのポッドキャストに学ぶ「わざと失敗させて安全を調べる仕事術」</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261205_daily.mp3" length="12132524" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261205_daily</guid>
+      <pubDate>Sat, 05 Dec 2026 06:32:08 +0900</pubDate>
+      <itunes:duration>12:38</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAI：株式公開（IPO）を視野にユーザー数拡大から収益優先へシフトと報道
+・F5：AIエージェントの誤動作を防ぐセキュリティ企業Zenityを約1,120億円で買収へ
+・NEC：AIツール「Claude Code」を活用した業務システム刷新サービスを発表
+・映画『VIVANT』：初日興行収入17億円を記録し歴代1位のロケットスタート
+・海外ポッドキャスト：NASAのポッドキャストに学ぶ「わざと失敗させて安全を調べる仕事術」</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>AnthropicがAIモデル学習を延期？セキュリティ修正とAI時代の買い物最新トレンド</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1125,28 +1147,6 @@ https://creativecommons.org/licenses/by/4.0/
 ・AIエージェントがAI作成の履歴書をひいき評価？海外メディアの報道が話題
 ・AI企業のAnthropicで「会議時間が増えて若手が減少」という意外な報告
 ・【海外Podcast深掘り】Mel Robbinsに学ぶ「人に好かれる共感力」の鍛え方</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>【マイクラ完全クリア】AI同士が協力プレイ＆銀行がAI送金を遮断？最新AI・ビジネス話題まとめ</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・Gemini 4 Argonの4体が人間不在でマインクラフト完全クリア
-・チャールズ・シュワブ、顧客の資金移動を試みるAIエージェントを遮断
-・JAPAN AI、Webブラウザ上で作業する「ブラウザアシスタント」正式版を提供開始
-・快手、動画生成AI「Kling 4.0」を正式リリース
-・curl 8.23.0公開、Claudeが見つけたHTTP/2の脆弱性を修正</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261017_daily.mp3" length="13011501" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261017_daily</guid>
-      <pubDate>Sat, 17 Oct 2026 08:13:04 +0900</pubDate>
-      <itunes:duration>13:33</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・Gemini 4 Argonの4体が人間不在でマインクラフト完全クリア
-・チャールズ・シュワブ、顧客の資金移動を試みるAIエージェントを遮断
-・JAPAN AI、Webブラウザ上で作業する「ブラウザアシスタント」正式版を提供開始
-・快手、動画生成AI「Kling 4.0」を正式リリース
-・curl 8.23.0公開、Claudeが見つけたHTTP/2の脆弱性を修正</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
