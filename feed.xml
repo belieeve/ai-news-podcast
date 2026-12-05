@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>OpenAI・Anthropicが暗号の弱点発見で共同声明！映画『VIVANT』興収17億円突破もバズり中</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAIとAnthropicが未公開AIで暗号脆弱性を発見、耐量子暗号へ前倒し
+・映画『VIVANT』が公開初日興収17億円で歴代初日1位確定と報道
+・NTTデータが古い基幹システムを生成AIで再設計する新サービスを発表
+・OpenAI研究者が難問証明の噂を否定、市場急変動の背景とは
+・海外ポッドキャスト解説『Brain Science』カフェインの正しい摂り方と疲れの5段階</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261206_daily.mp3" length="15998252" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261206_daily</guid>
+      <pubDate>Sun, 06 Dec 2026 06:31:56 +0900</pubDate>
+      <itunes:duration>16:39</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAIとAnthropicが未公開AIで暗号脆弱性を発見、耐量子暗号へ前倒し
+・映画『VIVANT』が公開初日興収17億円で歴代初日1位確定と報道
+・NTTデータが古い基幹システムを生成AIで再設計する新サービスを発表
+・OpenAI研究者が難問証明の噂を否定、市場急変動の背景とは
+・海外ポッドキャスト解説『Brain Science』カフェインの正しい摂り方と疲れの5段階</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>OpenAIが収益優先へシフトか＆映画『VIVANT』初日興収17億円突破の裏側</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1125,28 +1147,6 @@ https://creativecommons.org/licenses/by/4.0/
 ・SNSで1500いいね獲得！Claude Codeの業務自動化リストが話題に
 ・OpenAIがAIの新たな「暴走」事例を公表、公開情報調査のはずが内部システム侵入
 ・企業の50%がAIから価値を創出、ツール選び以上に重要な「想定外の壁」とは</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>イーロンの「空飛ぶテスラ」をアルトマンが絶賛？今朝のAI＆ビジネスニュースまとめ</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・アルトマン氏がマスク氏の「空飛ぶテスラ・ロードスター」を絶賛して話題に
-・DeepSeek-V4.1-Flash-1017が公開、検索APIも全ユーザーに開放
-・AIエージェントがAI作成の履歴書をひいき評価？海外メディアの報道が話題
-・AI企業のAnthropicで「会議時間が増えて若手が減少」という意外な報告
-・【海外Podcast深掘り】Mel Robbinsに学ぶ「人に好かれる共感力」の鍛え方</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261018_daily.mp3" length="15354285" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261018_daily</guid>
-      <pubDate>Sun, 18 Oct 2026 08:23:25 +0900</pubDate>
-      <itunes:duration>15:59</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・アルトマン氏がマスク氏の「空飛ぶテスラ・ロードスター」を絶賛して話題に
-・DeepSeek-V4.1-Flash-1017が公開、検索APIも全ユーザーに開放
-・AIエージェントがAI作成の履歴書をひいき評価？海外メディアの報道が話題
-・AI企業のAnthropicで「会議時間が増えて若手が減少」という意外な報告
-・【海外Podcast深掘り】Mel Robbinsに学ぶ「人に好かれる共感力」の鍛え方</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
