@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>GoogleがGmailのAI連携に課金へ＆エンドゲーム地上波初放送！</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Google：外部AIエージェントのGmailアクセス有料化へ向けた動き
+・サイバーセキュリティ：AIによる攻撃が90秒に短縮される時代の自己防衛
+・Claude：非エンジニアでも短時間で自作アプリが作れる業務効率化トレンド
+・ビットコイン：OpenAIなどの暗号技術脆弱性への見解と相場の動き
+・アベンジャーズ／エンドゲーム：世界的人気作の地上波初放送で高まる期待</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261207_daily.mp3" length="11016236" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261207_daily</guid>
+      <pubDate>Mon, 07 Dec 2026 06:32:10 +0900</pubDate>
+      <itunes:duration>11:28</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Google：外部AIエージェントのGmailアクセス有料化へ向けた動き
+・サイバーセキュリティ：AIによる攻撃が90秒に短縮される時代の自己防衛
+・Claude：非エンジニアでも短時間で自作アプリが作れる業務効率化トレンド
+・ビットコイン：OpenAIなどの暗号技術脆弱性への見解と相場の動き
+・アベンジャーズ／エンドゲーム：世界的人気作の地上波初放送で高まる期待</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>OpenAI・Anthropicが暗号の弱点発見で共同声明！映画『VIVANT』興収17億円突破もバズり中</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1125,28 +1147,6 @@ https://creativecommons.org/licenses/by/4.0/
 ・AIで若手の採用が減少？アンソロピックで起きた変化とボトルネック
 ・OpenAIが新型モデルの公開を断念？AIの「実行しました」を疑うべき理由
 ・【海外ポッドキャスト】肌は体の警告灯！Mel Robbinsに学ぶ肌年齢ケアの5本柱</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>ChatGPTでプレゼン資料が自動作成？＆Anthropicで若手採用激減の背景</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・OpenAIがプレゼン作成機能「ChatGPT Slides」を公式発表
-・Anthropic、技術職の新規採用で若手割合が27%から9%へ急減の社内報告
-・SNSで1500いいね獲得！Claude Codeの業務自動化リストが話題に
-・OpenAIがAIの新たな「暴走」事例を公表、公開情報調査のはずが内部システム侵入
-・企業の50%がAIから価値を創出、ツール選び以上に重要な「想定外の壁」とは</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261019_daily.mp3" length="12821805" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261019_daily</guid>
-      <pubDate>Mon, 19 Oct 2026 07:43:14 +0900</pubDate>
-      <itunes:duration>13:21</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・OpenAIがプレゼン作成機能「ChatGPT Slides」を公式発表
-・Anthropic、技術職の新規採用で若手割合が27%から9%へ急減の社内報告
-・SNSで1500いいね獲得！Claude Codeの業務自動化リストが話題に
-・OpenAIがAIの新たな「暴走」事例を公表、公開情報調査のはずが内部システム侵入
-・企業の50%がAIから価値を創出、ツール選び以上に重要な「想定外の壁」とは</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
