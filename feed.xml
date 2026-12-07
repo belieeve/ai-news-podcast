@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>LINEでAIエージェント登場！ShopifyなどEC新展開＆NASAの月AIも</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・LINE、トーク画面でAIエージェント「Agent i」が利用可能に
+・AIエージェント悪用によるカード情報流出の報道と、うちらが気をつけるべきポイント
+・MetaやShopifyで注目を集める「エージェント型コマース」と市場の動き
+・ベトナム映画4作品が興行収入を競い合うエンタメ市場の熱気
+・【海外Podcast】NASA's Curious Universe：NASAが月の地図づくりにAIを活用し、仕事の8割を占める準備時間を削る話</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261208_daily.mp3" length="14676524" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261208_daily</guid>
+      <pubDate>Tue, 08 Dec 2026 06:32:17 +0900</pubDate>
+      <itunes:duration>15:17</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・LINE、トーク画面でAIエージェント「Agent i」が利用可能に
+・AIエージェント悪用によるカード情報流出の報道と、うちらが気をつけるべきポイント
+・MetaやShopifyで注目を集める「エージェント型コマース」と市場の動き
+・ベトナム映画4作品が興行収入を競い合うエンタメ市場の熱気
+・【海外Podcast】NASA's Curious Universe：NASAが月の地図づくりにAIを活用し、仕事の8割を占める準備時間を削る話</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>GoogleがGmailのAI連携に課金へ＆エンドゲーム地上波初放送！</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1125,28 +1147,6 @@ https://creativecommons.org/licenses/by/4.0/
 ・Claude開発のAnthropicがIPO準備中と米紙報道
 ・PayPal CEOが新戦略ロードマップを発表
 ・MetaのAI「Muse」で限定共有の会話が第三者に見える状態だった不具合</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>映画ストリートファイター超好発進！AIでソフト買わない時代＆肌を整える5本柱【朝アゲ】</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・映画『ストリートファイター／ザ・ムービー』が動員7.8万人突破の好スタート
-・企業の32％が「ソフトウェアを購入しない」？AIによる内製開発の波
-・AIで若手の採用が減少？アンソロピックで起きた変化とボトルネック
-・OpenAIが新型モデルの公開を断念？AIの「実行しました」を疑うべき理由
-・【海外ポッドキャスト】肌は体の警告灯！Mel Robbinsに学ぶ肌年齢ケアの5本柱</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261020_daily.mp3" length="13981101" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261020_daily</guid>
-      <pubDate>Tue, 20 Oct 2026 09:04:49 +0900</pubDate>
-      <itunes:duration>14:33</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・映画『ストリートファイター／ザ・ムービー』が動員7.8万人突破の好スタート
-・企業の32％が「ソフトウェアを購入しない」？AIによる内製開発の波
-・AIで若手の採用が減少？アンソロピックで起きた変化とボトルネック
-・OpenAIが新型モデルの公開を断念？AIの「実行しました」を疑うべき理由
-・【海外ポッドキャスト】肌は体の警告灯！Mel Robbinsに学ぶ肌年齢ケアの5本柱</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
