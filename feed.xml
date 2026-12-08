@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>AnthropicがClaudeの暗号解読を禁止＆Gemini新機能とちいかわ映画の話題も毎朝解説</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Anthropic：Claudeでの暗号解読手法の開発を禁止すると発表
+・Gemini：Notebookの新機能「Comic」が話題に
+・内閣府：法令のAI読み取り共有基盤を開発中と報道
+・映画興行：2026年ランキングで「ちいかわ」や邦画実写の動向が話題に
+・NASA：宇宙望遠鏡の最初の一枚とトラブル対策の舞台裏</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261209_daily.mp3" length="10273964" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261209_daily</guid>
+      <pubDate>Wed, 09 Dec 2026 06:32:25 +0900</pubDate>
+      <itunes:duration>10:42</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Anthropic：Claudeでの暗号解読手法の開発を禁止すると発表
+・Gemini：Notebookの新機能「Comic」が話題に
+・内閣府：法令のAI読み取り共有基盤を開発中と報道
+・映画興行：2026年ランキングで「ちいかわ」や邦画実写の動向が話題に
+・NASA：宇宙望遠鏡の最初の一枚とトラブル対策の舞台裏</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>LINEでAIエージェント登場！ShopifyなどEC新展開＆NASAの月AIも</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1125,28 +1147,6 @@ https://creativecommons.org/licenses/by/4.0/
 ・MastercardがAIエージェント決済の早期アクセスを提供開始
 ・便利だけど不安？初期ユーザーがAIエージェントを削除している背景とは
 ・MetaのパーソナルAI「Muse」がリリース6週間で1,000万ユーザーを突破</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>磯村勇斗＆末澤誠也『mentor』が好発進！政府AI「源内」18万人導入とAnthropicのIPO報道も｜リナとモモの朝アゲトレンド</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・政府職員18万人にAIエージェント「源内」が順次投入開始
-・磯村勇斗×末澤誠也の映画『mentor』がヒットスタート
-・Claude開発のAnthropicがIPO準備中と米紙報道
-・PayPal CEOが新戦略ロードマップを発表
-・MetaのAI「Muse」で限定共有の会話が第三者に見える状態だった不具合</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261021_daily.mp3" length="10320045" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261021_daily</guid>
-      <pubDate>Wed, 21 Oct 2026 08:36:05 +0900</pubDate>
-      <itunes:duration>10:44</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・政府職員18万人にAIエージェント「源内」が順次投入開始
-・磯村勇斗×末澤誠也の映画『mentor』がヒットスタート
-・Claude開発のAnthropicがIPO準備中と米紙報道
-・PayPal CEOが新戦略ロードマップを発表
-・MetaのAI「Muse」で限定共有の会話が第三者に見える状態だった不具合</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
