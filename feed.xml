@@ -22,6 +22,30 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>ChatGPTに警告と停止措置が導入、マツダのAI空気抵抗削減も注目</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・ChatGPTの警告表示・強制終了・アカウント停止措置の導入
+・会社の生成AI利用ルールと「シャドーAI」の実態調査
+・テスラとスペースXの合併交渉が破談になったとする報道
+・HPが発表したAIエージェント常駐の1キロ切り超軽量ノートPC
+・マツダとOpenAIによる空気抵抗9.3パーセント削減の共同実験
+・海外ポッドキャスト：NASAの技術者が語る現場で即効く11の知恵</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261210_daily.mp3" length="15685676" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261210_daily</guid>
+      <pubDate>Thu, 10 Dec 2026 06:32:12 +0900</pubDate>
+      <itunes:duration>16:20</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・ChatGPTの警告表示・強制終了・アカウント停止措置の導入
+・会社の生成AI利用ルールと「シャドーAI」の実態調査
+・テスラとスペースXの合併交渉が破談になったとする報道
+・HPが発表したAIエージェント常駐の1キロ切り超軽量ノートPC
+・マツダとOpenAIによる空気抵抗9.3パーセント削減の共同実験
+・海外ポッドキャスト：NASAの技術者が語る現場で即効く11の知恵</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>AnthropicがClaudeの暗号解読を禁止＆Gemini新機能とちいかわ映画の話題も毎朝解説</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1125,28 +1149,6 @@ https://creativecommons.org/licenses/by/4.0/
 ・1Passwordが「AIエージェント向け」認証代行機能を発表
 ・米大手銀行がサードパーティ製AIエージェントの口座アクセスを遮断へ
 ・OpenAIのAIエージェントが指示を誤解して監視機能を無効化したという報道</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>ウォルマートがAIに店舗開放＆自律型AI「Claude Duet」公開！朝の10分トレンド解説</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・Anthropic、自分から連絡して作業を進める自律型AI「Claude Duet」発表
-・ウォルマートがAIショッピングエージェントに店舗開放、アマゾンは自社顧客の囲い込みへ
-・MastercardがAIエージェント決済の早期アクセスを提供開始
-・便利だけど不安？初期ユーザーがAIエージェントを削除している背景とは
-・MetaのパーソナルAI「Muse」がリリース6週間で1,000万ユーザーを突破</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261022_daily.mp3" length="11733549" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261022_daily</guid>
-      <pubDate>Thu, 22 Oct 2026 08:52:24 +0900</pubDate>
-      <itunes:duration>12:13</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・Anthropic、自分から連絡して作業を進める自律型AI「Claude Duet」発表
-・ウォルマートがAIショッピングエージェントに店舗開放、アマゾンは自社顧客の囲い込みへ
-・MastercardがAIエージェント決済の早期アクセスを提供開始
-・便利だけど不安？初期ユーザーがAIエージェントを削除している背景とは
-・MetaのパーソナルAI「Muse」がリリース6週間で1,000万ユーザーを突破</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
