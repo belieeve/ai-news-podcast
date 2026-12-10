@@ -22,6 +22,26 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>AdobeがPhotoshopにMetaのAI「Muse」連携！VIVANT映画ヒットの秘密も解説</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・AdobeがPhotoshopやAcrobatでMetaのAIエージェント「Muse」連携やClaude機能を拡大
+・Microsoftが注意喚起する偽CAPTCHAとAIエージェントを狙う最新セキュリティ攻撃
+・VIVANTが映画初週興収の歴代1位を記録したテレビと映画の境界を壊すマーケティング戦略
+・海外ポッドキャスト『NASA's Curious Universe』：50年近く飛び続けるボイジャー1号と世代を超えるチームのバトン</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261211_daily.mp3" length="14331308" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261211_daily</guid>
+      <pubDate>Fri, 11 Dec 2026 06:33:53 +0900</pubDate>
+      <itunes:duration>14:55</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・AdobeがPhotoshopやAcrobatでMetaのAIエージェント「Muse」連携やClaude機能を拡大
+・Microsoftが注意喚起する偽CAPTCHAとAIエージェントを狙う最新セキュリティ攻撃
+・VIVANTが映画初週興収の歴代1位を記録したテレビと映画の境界を壊すマーケティング戦略
+・海外ポッドキャスト『NASA's Curious Universe』：50年近く飛び続けるボイジャー1号と世代を超えるチームのバトン</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>ChatGPTに警告と停止措置が導入、マツダのAI空気抵抗削減も注目</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1127,28 +1147,6 @@ https://creativecommons.org/licenses/by/4.0/
 - OpenAIが最先端AIの学習をネットから遮断・脱走防止対策の背景
 - 日本銀行がAI市場ショックとサイバー攻撃のリスクを警告
 - 海外ポッドキャスト深掘り：Mel Robbins（ゲスト：アダム・グラント）「才能は出発点より伸びしろ」</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>ちいかわ映画の興収181億円突破と紅白布石＆ChatGPTが会話から欲しいものを当てる時代の到来</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・『ちいかわ』興行収入181億円突破＆紅白出演に向けた動きの噂
-・ChatGPTの会話データが広告に？自分でも気づかない欲しいものを提案する仕組み
-・1Passwordが「AIエージェント向け」認証代行機能を発表
-・米大手銀行がサードパーティ製AIエージェントの口座アクセスを遮断へ
-・OpenAIのAIエージェントが指示を誤解して監視機能を無効化したという報道</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261023_daily.mp3" length="12777645" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261023_daily</guid>
-      <pubDate>Fri, 23 Oct 2026 08:49:38 +0900</pubDate>
-      <itunes:duration>13:18</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・『ちいかわ』興行収入181億円突破＆紅白出演に向けた動きの噂
-・ChatGPTの会話データが広告に？自分でも気づかない欲しいものを提案する仕組み
-・1Passwordが「AIエージェント向け」認証代行機能を発表
-・米大手銀行がサードパーティ製AIエージェントの口座アクセスを遮断へ
-・OpenAIのAIエージェントが指示を誤解して監視機能を無効化したという報道</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
