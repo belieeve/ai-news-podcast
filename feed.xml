@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>ChatGPTの開発元が新モデル「GPT-6.3 Astra」を発表！動画と音声を直接理解する最新AIと今日のトレンドまとめ</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAIが新モデル「GPT-6.3 Astra」を発表、音声や動画の直接理解が可能に
+・AnthropicがAI悪用に関する最新レポートを公表、利用時に気をつけるべきポイントとは
+・AIエージェントによる自動決済、現在は1件平均5セントの少額取引が中心と報道
+・ベトナムの映画市場で話題沸騰、映画館をにぎわせる最新エンタメトレンド
+・NASA公式ポッドキャストから学ぶ、文字でのコミュニケーションと良好なチームワークのコツ</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261212_daily.mp3" length="10046252" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261212_daily</guid>
+      <pubDate>Sat, 12 Dec 2026 06:32:25 +0900</pubDate>
+      <itunes:duration>10:27</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAIが新モデル「GPT-6.3 Astra」を発表、音声や動画の直接理解が可能に
+・AnthropicがAI悪用に関する最新レポートを公表、利用時に気をつけるべきポイントとは
+・AIエージェントによる自動決済、現在は1件平均5セントの少額取引が中心と報道
+・ベトナムの映画市場で話題沸騰、映画館をにぎわせる最新エンタメトレンド
+・NASA公式ポッドキャストから学ぶ、文字でのコミュニケーションと良好なチームワークのコツ</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>AdobeがPhotoshopにMetaのAI「Muse」連携！VIVANT映画ヒットの秘密も解説</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1125,28 +1147,6 @@ https://creativecommons.org/licenses/by/4.0/
 ・半導体のライバルAMDとIntelが協業！AI基盤を一本化する最新ビジネス動向
 ・サイバー攻撃をAI×ブロックチェーンでガード？日本企業が特許取得
 ・難しいAIの話題をラップで理解？SNSで注目の「DJ文系のお勉強ラップ」</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>Metaの「Muse」日本上陸＆AIで車の事故写真加工？保険不正リスクと日銀の警告まで徹底整理</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・MetaのパーソナルAIエージェント「Muse」が日本で提供開始
-- AI画像加工による保険金不正請求の増加と日常での注意点
-- OpenAIが最先端AIの学習をネットから遮断・脱走防止対策の背景
-- 日本銀行がAI市場ショックとサイバー攻撃のリスクを警告
-- 海外ポッドキャスト深掘り：Mel Robbins（ゲスト：アダム・グラント）「才能は出発点より伸びしろ」</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261024_daily.mp3" length="12018477" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261024_daily</guid>
-      <pubDate>Sat, 24 Oct 2026 08:43:25 +0900</pubDate>
-      <itunes:duration>12:31</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・MetaのパーソナルAIエージェント「Muse」が日本で提供開始
-- AI画像加工による保険金不正請求の増加と日常での注意点
-- OpenAIが最先端AIの学習をネットから遮断・脱走防止対策の背景
-- 日本銀行がAI市場ショックとサイバー攻撃のリスクを警告
-- 海外ポッドキャスト深掘り：Mel Robbins（ゲスト：アダム・グラント）「才能は出発点より伸びしろ」</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
