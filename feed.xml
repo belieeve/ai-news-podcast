@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>AI悪用攻撃にマイクロソフトが警告＆Anthropic50万人調査で見るAIの今</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Microsoft：AIを悪用したサーバー脆弱性攻撃の加速に注意喚起（報道）
+・Anthropic：世界50万人に聞いた「AIと生活」の大規模調査結果を発表（公式発表）
+・Speak：OpenAIバックアップのAI英会話学習アプリが話題（報道）
+・SpaceX：2027年に売上4倍増の見通しと報道（報道）
+・【海外ポッドキャスト】NASA「Houston We Have a Podcast」に学ぶ言葉の伝え方</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261214_daily.mp3" length="12490796" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261214_daily</guid>
+      <pubDate>Mon, 14 Dec 2026 06:31:30 +0900</pubDate>
+      <itunes:duration>13:00</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Microsoft：AIを悪用したサーバー脆弱性攻撃の加速に注意喚起（報道）
+・Anthropic：世界50万人に聞いた「AIと生活」の大規模調査結果を発表（公式発表）
+・Speak：OpenAIバックアップのAI英会話学習アプリが話題（報道）
+・SpaceX：2027年に売上4倍増の見通しと報道（報道）
+・【海外ポッドキャスト】NASA「Houston We Have a Podcast」に学ぶ言葉の伝え方</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>Anthropicの規約更新＆Apple WatchにAIエージェント登場報道！『ふつうの軽音部』2027年アニメ化も話題</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1105,48 +1127,6 @@ NASAの制作物は米国では一般に著作権の対象外です（NASA Brand
 ・AIを使ったサイバー攻撃はまだ8％？セキュリティ調査の実態
 ・職場のAI活用で「削減時間」の報告が経営陣に通じない理由
 ・「女性版ジョブズ」と呼ばれた起業家の詐欺ドキュメンタリーが全米ヒット</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>銀座の老舗映画館「シネスイッチ銀座」閉館へ＆ChatGPT広告が89カ国に拡大！朝の最新バズニュース</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・71年の歴史に幕。老舗映画館「シネスイッチ銀座」が閉館へ
-・OpenAIがChatGPTの広告を89カ国へ拡大！広告主は10万社超え
-・パナソニックやRIZAPで発覚？禁止AIへのデータ入力問題とセキュリティ
-・予約や決済も自動化！韓国や日本で加速する「AIエージェント」のリアル
-・海外ポッドキャスト深掘り：AIセキュリティの「便利さ」と「守り方」
-
-海外Podcastコーナーは、新着ニュースではなく過去回から学ぶ特別版です。
-出典：Open Source Initiative「Deep Dive AI」Episode 6: How to secure AI systems。Bruce Draper・Deb Bryant出演、制作協力Nicole Martinelli。
-原文：https://opensource.org/episode-6-transcript
-ライセンス：Creative Commons Attribution 4.0 International (CC BY 4.0)
-https://creativecommons.org/licenses/by/4.0/
-公式文字起こしを日本語で要約・再構成し、独自のAI音声で紹介しました。原番組の音声・音楽は使用していません。「今日からできること」は当番組編集部の応用案です。原制作者による公認・推奨を示すものではありません。
-原番組の発言は出演者個人の見解であり、所属組織・顧客の見解や法的助言ではありません。原番組スポンサーは編集内容の承認に関与していません。原資料は無保証で提供されています。
-
-補足：台本内の「第三者的な評価」は、開発者と試験・評価担当者の役割を分ける趣旨です。必ず外部組織に依頼するという意味ではありません。</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261026_daily.mp3" length="9764397" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261026_daily</guid>
-      <pubDate>Mon, 26 Oct 2026 08:32:13 +0900</pubDate>
-      <itunes:duration>10:10</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・71年の歴史に幕。老舗映画館「シネスイッチ銀座」が閉館へ
-・OpenAIがChatGPTの広告を89カ国へ拡大！広告主は10万社超え
-・パナソニックやRIZAPで発覚？禁止AIへのデータ入力問題とセキュリティ
-・予約や決済も自動化！韓国や日本で加速する「AIエージェント」のリアル
-・海外ポッドキャスト深掘り：AIセキュリティの「便利さ」と「守り方」
-
-海外Podcastコーナーは、新着ニュースではなく過去回から学ぶ特別版です。
-出典：Open Source Initiative「Deep Dive AI」Episode 6: How to secure AI systems。Bruce Draper・Deb Bryant出演、制作協力Nicole Martinelli。
-原文：https://opensource.org/episode-6-transcript
-ライセンス：Creative Commons Attribution 4.0 International (CC BY 4.0)
-https://creativecommons.org/licenses/by/4.0/
-公式文字起こしを日本語で要約・再構成し、独自のAI音声で紹介しました。原番組の音声・音楽は使用していません。「今日からできること」は当番組編集部の応用案です。原制作者による公認・推奨を示すものではありません。
-原番組の発言は出演者個人の見解であり、所属組織・顧客の見解や法的助言ではありません。原番組スポンサーは編集内容の承認に関与していません。原資料は無保証で提供されています。
-
-補足：台本内の「第三者的な評価」は、開発者と試験・評価担当者の役割を分ける趣旨です。必ず外部組織に依頼するという意味ではありません。</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
