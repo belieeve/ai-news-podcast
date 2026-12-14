@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>ChatGPTがMacを5倍速で操作？新機能Skydiveと最新AIトレンドまとめ</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・ChatGPT、Macを従来比5倍速で自動操作する新機能「Skydive」の話題
+・Claude Codeなどを標的とした開発ツール周辺の脆弱性とセキュリティの注意点
+・フリマアプリ「nook」、古着の査定や出品をAIエージェントが支援する取り組み
+・NTTドコモ系企業における、仕入れ交渉の責任者としてAIエージェントを活用する展望
+・NASA公式ポッドキャスト『Small Steps, Giant Leaps』より、宇宙産業を支える現場の技術職と教育プログラムの深掘り</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261215_daily.mp3" length="15199532" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261215_daily</guid>
+      <pubDate>Tue, 15 Dec 2026 06:41:48 +0900</pubDate>
+      <itunes:duration>15:49</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・ChatGPT、Macを従来比5倍速で自動操作する新機能「Skydive」の話題
+・Claude Codeなどを標的とした開発ツール周辺の脆弱性とセキュリティの注意点
+・フリマアプリ「nook」、古着の査定や出品をAIエージェントが支援する取り組み
+・NTTドコモ系企業における、仕入れ交渉の責任者としてAIエージェントを活用する展望
+・NASA公式ポッドキャスト『Small Steps, Giant Leaps』より、宇宙産業を支える現場の技術職と教育プログラムの深掘り</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>AI悪用攻撃にマイクロソフトが警告＆Anthropic50万人調査で見るAIの今</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1105,28 +1127,6 @@ NASAの制作物は米国では一般に著作権の対象外です（NASA Brand
 ・LINEヤフーが法人向けAIエージェント「Agent i Biz」を提供開始
 ・プラスアルファ・コンサルティング、「カスタマーリングス」にマーケ支援AIを搭載
 ・アンソロピックの支出が160兆円規模に？AIインフラ投資の激化</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>韓国でちいかわ映画が異例の大ヒット＆AIで人間確認する新技術</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・「ちいかわ」映画が韓国ボックスオフィスで異例の1位を記録
-・画面の向こうは本当に人間？AI時代に本人を証明する最新技術
-・AIを使ったサイバー攻撃はまだ8％？セキュリティ調査の実態
-・職場のAI活用で「削減時間」の報告が経営陣に通じない理由
-・「女性版ジョブズ」と呼ばれた起業家の詐欺ドキュメンタリーが全米ヒット</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261027_daily.mp3" length="9549741" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261027_daily</guid>
-      <pubDate>Tue, 27 Oct 2026 09:10:37 +0900</pubDate>
-      <itunes:duration>09:56</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・「ちいかわ」映画が韓国ボックスオフィスで異例の1位を記録
-・画面の向こうは本当に人間？AI時代に本人を証明する最新技術
-・AIを使ったサイバー攻撃はまだ8％？セキュリティ調査の実態
-・職場のAI活用で「削減時間」の報告が経営陣に通じない理由
-・「女性版ジョブズ」と呼ばれた起業家の詐欺ドキュメンタリーが全米ヒット</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
