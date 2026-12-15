@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>ChatGPTがPC操作を代行？＆AI併用で約8割がヒヤリハットの実態</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・ChatGPTのPC操作代行に関する新機能と自律操作の注目ポイント
+・Citrixの脆弱性悪用が疑われるAIエージェントによるセキュリティリスク
+・Wordと生成AIの併用で約8割がミス・ヒヤリハットを経験した調査データ
+・OpenAIが分析した企業間のAI活用格差が半年で8倍に拡大した背景
+・フォルダブルスマホ（折りたたみ端末）とAIエージェントの相性の良さ</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261216_daily.mp3" length="12335276" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261216_daily</guid>
+      <pubDate>Wed, 16 Dec 2026 01:04:41 +0900</pubDate>
+      <itunes:duration>12:50</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・ChatGPTのPC操作代行に関する新機能と自律操作の注目ポイント
+・Citrixの脆弱性悪用が疑われるAIエージェントによるセキュリティリスク
+・Wordと生成AIの併用で約8割がミス・ヒヤリハットを経験した調査データ
+・OpenAIが分析した企業間のAI活用格差が半年で8倍に拡大した背景
+・フォルダブルスマホ（折りたたみ端末）とAIエージェントの相性の良さ</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>ChatGPTがMacを5倍速で操作？新機能Skydiveと最新AIトレンドまとめ</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1105,28 +1127,6 @@ NASAの制作物は米国では一般に著作権の対象外です（NASA Brand
 ・AIハッカーが4時間で深刻な脆弱性を発見！AI時代のセキュリティ対策
 ・みずほグループが3万人にAIエージェント「Cowork」を順次導入
 ・Anthropicが正社員1人の創薬ベンチャーを買収し自社で薬の研究開発へ</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>2030年にAIエージェント利用率50%！？LINEヤフーの最新マーケAIと身近に迫るサイバーリスク</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・2030年には企業の50%が導入？Gartnerが予測する「AIエージェント」の未来
-・サイト経由のサイバー攻撃急増、生成AI悪用の懸念と日常で気をつけるべきポイント
-・LINEヤフーが法人向けAIエージェント「Agent i Biz」を提供開始
-・プラスアルファ・コンサルティング、「カスタマーリングス」にマーケ支援AIを搭載
-・アンソロピックの支出が160兆円規模に？AIインフラ投資の激化</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261028_daily.mp3" length="8591277" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261028_daily</guid>
-      <pubDate>Wed, 28 Oct 2026 09:12:24 +0900</pubDate>
-      <itunes:duration>08:56</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・2030年には企業の50%が導入？Gartnerが予測する「AIエージェント」の未来
-・サイト経由のサイバー攻撃急増、生成AI悪用の懸念と日常で気をつけるべきポイント
-・LINEヤフーが法人向けAIエージェント「Agent i Biz」を提供開始
-・プラスアルファ・コンサルティング、「カスタマーリングス」にマーケ支援AIを搭載
-・アンソロピックの支出が160兆円規模に？AIインフラ投資の激化</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
