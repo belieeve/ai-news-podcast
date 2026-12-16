@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>Geminiの新サイバー防御AIとAI買い物時代の到来＆映画VIVANTの出雲大社奉納</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Gemini Titanium：Googleが発表したサイバー防御AIと未知の脆弱性発見
+・DeNA：AIエージェントを社員として配属する組織の仕組みを外部提供へ
+・Glance CEO：次の顧客は人間ではなくAIエージェントになる予測
+・VIVANT：興収105億円超の映画が出雲大社へ奉納された話題
+・NASA公式ポッドキャスト：月の裏側を飛んだ飛行士が残した目と声の記録</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261217_daily.mp3" length="10641836" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261217_daily</guid>
+      <pubDate>Thu, 17 Dec 2026 06:31:33 +0900</pubDate>
+      <itunes:duration>11:05</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Gemini Titanium：Googleが発表したサイバー防御AIと未知の脆弱性発見
+・DeNA：AIエージェントを社員として配属する組織の仕組みを外部提供へ
+・Glance CEO：次の顧客は人間ではなくAIエージェントになる予測
+・VIVANT：興収105億円超の映画が出雲大社へ奉納された話題
+・NASA公式ポッドキャスト：月の裏側を飛んだ飛行士が残した目と声の記録</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>ChatGPTがPC操作を代行？＆AI併用で約8割がヒヤリハットの実態</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1105,28 +1127,6 @@ NASAの制作物は米国では一般に著作権の対象外です（NASA Brand
 原文（公式文字起こし）：https://www.nasa.gov/podcasts/houston-we-have-a-podcast/chapea-2-audio-log-4/
 NASAの制作物は米国では一般に著作権の対象外です（NASA Brand &amp; Usage Guidelines https://www.nasa.gov/nasa-brand-center/images-and-media/ ）。公式文字起こしを日本語で要約・再構成し、独自のAI音声で紹介しました。原番組の音声・音楽は使用していません。「今日からできること」は当番組編集部の応用案です。NASAおよび出演者による公認・推奨を示すものではありません。
 補足：CHAPEA 2の乗組員は地上の模擬実験に参加する研究クルーで、宇宙飛行士ではありません。退出予定日（10月31日）は収録時点の予定です。</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>AmexがAIの「勝手買い」対策を発表！iMessageで動くAI＆みずほ3万人AI導入も</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・Amexが提案するAIエージェントの勝手に購入リスクを防ぐ新アプローチ
-・OpenAIのAI「Dot」がiMessageから操作可能に！試験提供がスタート
-・AIハッカーが4時間で深刻な脆弱性を発見！AI時代のセキュリティ対策
-・みずほグループが3万人にAIエージェント「Cowork」を順次導入
-・Anthropicが正社員1人の創薬ベンチャーを買収し自社で薬の研究開発へ</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261029_daily.mp3" length="11616813" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261029_daily</guid>
-      <pubDate>Thu, 29 Oct 2026 09:34:24 +0900</pubDate>
-      <itunes:duration>12:05</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・Amexが提案するAIエージェントの勝手に購入リスクを防ぐ新アプローチ
-・OpenAIのAI「Dot」がiMessageから操作可能に！試験提供がスタート
-・AIハッカーが4時間で深刻な脆弱性を発見！AI時代のセキュリティ対策
-・みずほグループが3万人にAIエージェント「Cowork」を順次導入
-・Anthropicが正社員1人の創薬ベンチャーを買収し自社で薬の研究開発へ</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
