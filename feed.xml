@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>OpenAIがGPT-6.3 Astra発表＆LoLを完走したAIがBAN？毎朝10分トレンド</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAIが最新のフラッグシップモデル「GPT-6.3 Astra」を発表
+・Gartnerの調査で判明したAIエージェントの無防備なセキュリティ現状
+・「ユビー生成AI」が全国200施設以上の病院で導入拡大
+・OpenAIのAI「Skydive」がLoLの1試合を完走もアカウント停止に
+・【海外ポッドキャスト】NASAの番組から学ぶ「うっかりミスを防ぐ記憶と設計の仕組み」</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261218_daily.mp3" length="12587180" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261218_daily</guid>
+      <pubDate>Fri, 18 Dec 2026 06:31:32 +0900</pubDate>
+      <itunes:duration>13:06</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAIが最新のフラッグシップモデル「GPT-6.3 Astra」を発表
+・Gartnerの調査で判明したAIエージェントの無防備なセキュリティ現状
+・「ユビー生成AI」が全国200施設以上の病院で導入拡大
+・OpenAIのAI「Skydive」がLoLの1試合を完走もアカウント停止に
+・【海外ポッドキャスト】NASAの番組から学ぶ「うっかりミスを防ぐ記憶と設計の仕組み」</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>Geminiの新サイバー防御AIとAI買い物時代の到来＆映画VIVANTの出雲大社奉納</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1095,38 +1117,6 @@
 ・DoorDashで外部AIエージェント経由の注文が数百件にとどまるとの報道
 ・片手操作でスキマ時間に遊べる「縦画面スマホゲーム」のトレンド背景
 ・NASA公式ポッドキャスト『Houston We Have a Podcast』に学ぶ「試作機での予行演習」</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>Metaの買い物AI「Muse」が日本上陸＆SNSとAIの最新ニュースまとめ</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・MetaがAIエージェント「Muse」の日本提供を開始、買い物利用が拡大
-・生成AIに入力しちゃダメなデータとは？情報漏洩のリアルな原因
-・建設業界のAI活用が「メール作成」で止まってしまう現場の壁
-・撮影素材なし！テキスト一行からショート動画を作るAI「ピカディ」
-・【海外ポッドキャスト】NASAの火星模擬実験から学ぶ「伝えきる文章術」
-
-海外ポッドキャストコーナーの出典：NASA「Houston We Have a Podcast」Episode 442: CHAPEA 2: Audio Log 4（2026年10月23日公開）。ホストKenna Pell、研究主任Grace Douglas、CHAPEA 2乗組員が出演。
-原文（公式文字起こし）：https://www.nasa.gov/podcasts/houston-we-have-a-podcast/chapea-2-audio-log-4/
-NASAの制作物は米国では一般に著作権の対象外です（NASA Brand &amp; Usage Guidelines https://www.nasa.gov/nasa-brand-center/images-and-media/ ）。公式文字起こしを日本語で要約・再構成し、独自のAI音声で紹介しました。原番組の音声・音楽は使用していません。「今日からできること」は当番組編集部の応用案です。NASAおよび出演者による公認・推奨を示すものではありません。
-補足：CHAPEA 2の乗組員は地上の模擬実験に参加する研究クルーで、宇宙飛行士ではありません。退出予定日（10月31日）は収録時点の予定です。</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261030_daily.mp3" length="14943788" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261030_daily</guid>
-      <pubDate>Fri, 30 Oct 2026 09:33:18 +0900</pubDate>
-      <itunes:duration>15:33</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・MetaがAIエージェント「Muse」の日本提供を開始、買い物利用が拡大
-・生成AIに入力しちゃダメなデータとは？情報漏洩のリアルな原因
-・建設業界のAI活用が「メール作成」で止まってしまう現場の壁
-・撮影素材なし！テキスト一行からショート動画を作るAI「ピカディ」
-・【海外ポッドキャスト】NASAの火星模擬実験から学ぶ「伝えきる文章術」
-
-海外ポッドキャストコーナーの出典：NASA「Houston We Have a Podcast」Episode 442: CHAPEA 2: Audio Log 4（2026年10月23日公開）。ホストKenna Pell、研究主任Grace Douglas、CHAPEA 2乗組員が出演。
-原文（公式文字起こし）：https://www.nasa.gov/podcasts/houston-we-have-a-podcast/chapea-2-audio-log-4/
-NASAの制作物は米国では一般に著作権の対象外です（NASA Brand &amp; Usage Guidelines https://www.nasa.gov/nasa-brand-center/images-and-media/ ）。公式文字起こしを日本語で要約・再構成し、独自のAI音声で紹介しました。原番組の音声・音楽は使用していません。「今日からできること」は当番組編集部の応用案です。NASAおよび出演者による公認・推奨を示すものではありません。
-補足：CHAPEA 2の乗組員は地上の模擬実験に参加する研究クルーで、宇宙飛行士ではありません。退出予定日（10月31日）は収録時点の予定です。</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
