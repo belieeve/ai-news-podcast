@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>ChatGPTや生成AIに生データ入力が約6割？リスク対策＆Apple新メモリ</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・生成AIに入力した社内データの実態調査とセキュリティ対策
+・AppleとMicronが米国製メモリの供給パートナーシップを拡大
+・Metaが巨額の資本循環で狙うAIエージェントの覇権構想
+・NVIDIAがPCを自動操作するオープンソースエージェント「NOCA」を公開
+・【海外ポッドキャスト】NASA宇宙飛行士に学ぶ「かなわなくてもいい大きな目標」の持ち方</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261220_daily.mp3" length="17232428" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261220_daily</guid>
+      <pubDate>Sun, 20 Dec 2026 06:31:36 +0900</pubDate>
+      <itunes:duration>17:56</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・生成AIに入力した社内データの実態調査とセキュリティ対策
+・AppleとMicronが米国製メモリの供給パートナーシップを拡大
+・Metaが巨額の資本循環で狙うAIエージェントの覇権構想
+・NVIDIAがPCを自動操作するオープンソースエージェント「NOCA」を公開
+・【海外ポッドキャスト】NASA宇宙飛行士に学ぶ「かなわなくてもいい大きな目標」の持ち方</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>ChatGPTが画面共有＆ライブ映像対応！AIエージェント注意点と邦画バズ</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1095,28 +1117,6 @@
 ・OpenAIの資金調達規模に関する最新報道とAI投資の市場動向
 ・ドキュメントサイト閲覧の8割がAIエージェントに移行しているというWebトレンド
 ・Googleが発表したDNA設計を行うAIエージェントの最新研究</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>メモリ高騰でPCゲーマー激怒？アルトマン発言とClaude最上位プラン爆誕生＆NASAに学ぶ反省の仕組み</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・OpenAIアルトマンCEOの発言とメモリ高騰でPCゲーマー界隈が話題に
-・AI開発基盤9社で侵害公表、うちらが知っておくべきセキュリティ対策
-・Claudeが月額200ドルの最上位プラン「Ultra」を公式発表
-・秋アニメ話題作『生徒会にも穴はある！』陸奥こまろが衝撃の立体化
-・【海外Podcast】NASAの軌道チームに学ぶ「失敗を反省会で終わらせない」仕組み</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261101_daily.mp3" length="14197292" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261101_daily</guid>
-      <pubDate>Sun, 01 Nov 2026 08:55:55 +0900</pubDate>
-      <itunes:duration>14:47</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・OpenAIアルトマンCEOの発言とメモリ高騰でPCゲーマー界隈が話題に
-・AI開発基盤9社で侵害公表、うちらが知っておくべきセキュリティ対策
-・Claudeが月額200ドルの最上位プラン「Ultra」を公式発表
-・秋アニメ話題作『生徒会にも穴はある！』陸奥こまろが衝撃の立体化
-・【海外Podcast】NASAの軌道チームに学ぶ「失敗を反省会で終わらせない」仕組み</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
