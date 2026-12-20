@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>OpenAI「1強」変化でAI競争が激化＆『ちいかわ』映画ヒットの裏側まとめ</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAI「1強」変化、競争激化でAI業界の地図が急変動
+・AIがシステムの脆弱性を即発見？企業が焦るセキュリティ最新事情
+・『ちいかわ』映画が大ヒットも制作会社に興収還元ほぼなしの理由
+・『アベンジャーズ』と『デューン』ダブルヒットで北米映画界に新記録
+・【海外ポッドキャスト】NASA番組に学ぶ「宇宙の95%をしめる見えないもの」の調べ方</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261221_daily.mp3" length="13195820" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261221_daily</guid>
+      <pubDate>Mon, 21 Dec 2026 06:31:49 +0900</pubDate>
+      <itunes:duration>13:44</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAI「1強」変化、競争激化でAI業界の地図が急変動
+・AIがシステムの脆弱性を即発見？企業が焦るセキュリティ最新事情
+・『ちいかわ』映画が大ヒットも制作会社に興収還元ほぼなしの理由
+・『アベンジャーズ』と『デューン』ダブルヒットで北米映画界に新記録
+・【海外ポッドキャスト】NASA番組に学ぶ「宇宙の95%をしめる見えないもの」の調べ方</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>ChatGPTや生成AIに生データ入力が約6割？リスク対策＆Apple新メモリ</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1095,28 +1117,6 @@
 ・中小企業向けWebセキュリティ診断「Emergency Security Action」の提供開始
 ・全米映画ランキング最新動向！新作ホラーやサスペンスの首位争い
 ・海外ポッドキャスト深掘り：AIが作った作品に著作権はある？弁護士が語る境界線</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>NTTドコモがAI×通信で顧客対応を爆速化＆PCの安全をAIに聞ける無料ツールが登場！毎朝10分トレンド解説</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・NTTドコモビジネスが「AI×通信」で顧客接点を高度化する取り組みを開始
-・PCの安全点検をAIエージェントに日本語で聞けるスキル「pc-security-checkup」が無料公開
-・OpenAIの資金調達規模に関する最新報道とAI投資の市場動向
-・ドキュメントサイト閲覧の8割がAIエージェントに移行しているというWebトレンド
-・Googleが発表したDNA設計を行うAIエージェントの最新研究</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261102_daily.mp3" length="10332716" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261102_daily</guid>
-      <pubDate>Mon, 02 Nov 2026 00:07:25 +0900</pubDate>
-      <itunes:duration>10:45</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・NTTドコモビジネスが「AI×通信」で顧客接点を高度化する取り組みを開始
-・PCの安全点検をAIエージェントに日本語で聞けるスキル「pc-security-checkup」が無料公開
-・OpenAIの資金調達規模に関する最新報道とAI投資の市場動向
-・ドキュメントサイト閲覧の8割がAIエージェントに移行しているというWebトレンド
-・Googleが発表したDNA設計を行うAIエージェントの最新研究</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
