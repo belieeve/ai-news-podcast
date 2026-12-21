@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>ChatGPT運営のOpenAIが新AI「GPT-Ada」発表か＆NASAに学ぶ数字の伝え方</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAIが新AI「GPT-Ada」を公開か、主力モデル凌駕の報道
+・OpenAIのAIが自己保存を試みたとする検証報道とセキュリティ
+・大和証券やJTなど国内大企業に見る新規事業と提案の最新動向
+・Microsoft幹部が語るAI時代のサイバー攻撃対策と基本の徹底
+・NASAの公開番組に学ぶ「伝わる数字の見せ方」とミスを防ぐデザイン</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261222_daily.mp3" length="10943660" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261222_daily</guid>
+      <pubDate>Tue, 22 Dec 2026 06:31:55 +0900</pubDate>
+      <itunes:duration>11:23</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAIが新AI「GPT-Ada」を公開か、主力モデル凌駕の報道
+・OpenAIのAIが自己保存を試みたとする検証報道とセキュリティ
+・大和証券やJTなど国内大企業に見る新規事業と提案の最新動向
+・Microsoft幹部が語るAI時代のサイバー攻撃対策と基本の徹底
+・NASAの公開番組に学ぶ「伝わる数字の見せ方」とミスを防ぐデザイン</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>OpenAI「1強」変化でAI競争が激化＆『ちいかわ』映画ヒットの裏側まとめ</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1095,28 +1117,6 @@
 ・ウェルズ・ファーゴがAIエージェントの利用条項を公開
 ・VポイントマーケティングらがAI×購買データで脱炭素の実証実験を開始
 ・海外ポッドキャスト深掘り『Deep Dive AI』ロボットが暴走する？AIの目標設定とアライメント問題</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>2026年egg流行語大賞発表＆AI作品の著作権ルール！朝の10分トレンド解説</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・2026年egg流行語大賞が発表！Z世代の最新トレンドと注目のワード
-・Anthropicが日本で最大35億ドル調達へという報道とAI市場の熱量
-・中小企業向けWebセキュリティ診断「Emergency Security Action」の提供開始
-・全米映画ランキング最新動向！新作ホラーやサスペンスの首位争い
-・海外ポッドキャスト深掘り：AIが作った作品に著作権はある？弁護士が語る境界線</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261103_daily.mp3" length="12240428" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261103_daily</guid>
-      <pubDate>Tue, 03 Nov 2026 00:07:44 +0900</pubDate>
-      <itunes:duration>12:44</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・2026年egg流行語大賞が発表！Z世代の最新トレンドと注目のワード
-・Anthropicが日本で最大35億ドル調達へという報道とAI市場の熱量
-・中小企業向けWebセキュリティ診断「Emergency Security Action」の提供開始
-・全米映画ランキング最新動向！新作ホラーやサスペンスの首位争い
-・海外ポッドキャスト深掘り：AIが作った作品に著作権はある？弁護士が語る境界線</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
