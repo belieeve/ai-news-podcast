@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>ChatGPT運営のOpenAIが安全ルールを強化＆ソフトバンクが1000人異動でAI人材育成へ</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAIがAIモデル研究に「セーフティケース」提出を義務化か
+・ソフトバンクが1000人規模のAI人材異動と「AI修行」を実施
+・野放しAIエージェントのリスクと管理ツールの現状
+・無料AIエージェントツール「Pi Roam」のリリース
+・NASAポッドキャスト深掘り「月の南極に作る月面基地計画」</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261223_daily.mp3" length="15298988" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261223_daily</guid>
+      <pubDate>Wed, 23 Dec 2026 06:31:56 +0900</pubDate>
+      <itunes:duration>15:56</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAIがAIモデル研究に「セーフティケース」提出を義務化か
+・ソフトバンクが1000人規模のAI人材異動と「AI修行」を実施
+・野放しAIエージェントのリスクと管理ツールの現状
+・無料AIエージェントツール「Pi Roam」のリリース
+・NASAポッドキャスト深掘り「月の南極に作る月面基地計画」</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>ChatGPT運営のOpenAIが新AI「GPT-Ada」発表か＆NASAに学ぶ数字の伝え方</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1095,28 +1117,6 @@
 ・Claude Codeを相棒に減量？個人向けAIエージェントの可能性
 ・沖縄のパームロイヤルホテルが「AIトラベル」提携で業務効率化
 ・【海外ポッドキャスト】『Deep Dive AI』に学ぶ「自動の意思決定」とルール作り</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>2026年のトレンドワード予測発表＆サム・アルトマンが警告するAIセキュリティのリアル</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・電通報が「2026年11月のトレンドワード」を発表
-・サム・アルトマン氏がAIによるサイバー防御の転換を警告
-・ウェルズ・ファーゴがAIエージェントの利用条項を公開
-・VポイントマーケティングらがAI×購買データで脱炭素の実証実験を開始
-・海外ポッドキャスト深掘り『Deep Dive AI』ロボットが暴走する？AIの目標設定とアライメント問題</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261104_daily.mp3" length="11278508" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261104_daily</guid>
-      <pubDate>Wed, 04 Nov 2026 06:16:35 +0900</pubDate>
-      <itunes:duration>11:44</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・電通報が「2026年11月のトレンドワード」を発表
-・サム・アルトマン氏がAIによるサイバー防御の転換を警告
-・ウェルズ・ファーゴがAIエージェントの利用条項を公開
-・VポイントマーケティングらがAI×購買データで脱炭素の実証実験を開始
-・海外ポッドキャスト深掘り『Deep Dive AI』ロボットが暴走する？AIの目標設定とアライメント問題</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
