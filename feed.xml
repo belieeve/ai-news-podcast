@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>ChatGPTなどの生成AI利用が企業で84％に急増！AI買い物の未来＆NASA宇宙望遠鏡秘話</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・ChatGPTなど生成AIの企業利用率が84％に急拡大した実態
+・Google DeepMindが発表したAIエージェントを守るセキュリティ技術
+・Amazonやウォルマートに影響を与えるAI買い物代行と機械向け広告の予測
+・秋田ケーブルテレビがコンタクトセンターに導入したAIエージェント
+・NASAが公開した宇宙望遠鏡ローマン打ち上げの舞台裏ポッドキャスト</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261224_daily.mp3" length="12637868" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261224_daily</guid>
+      <pubDate>Thu, 24 Dec 2026 06:32:05 +0900</pubDate>
+      <itunes:duration>13:09</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・ChatGPTなど生成AIの企業利用率が84％に急拡大した実態
+・Google DeepMindが発表したAIエージェントを守るセキュリティ技術
+・Amazonやウォルマートに影響を与えるAI買い物代行と機械向け広告の予測
+・秋田ケーブルテレビがコンタクトセンターに導入したAIエージェント
+・NASAが公開した宇宙望遠鏡ローマン打ち上げの舞台裏ポッドキャスト</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>ChatGPT運営のOpenAIが安全ルールを強化＆ソフトバンクが1000人異動でAI人材育成へ</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1095,28 +1117,6 @@
 ・OpenAIのAIがLinuxの脆弱性を大量発見、セキュリティ対策の最前線
 ・SBI証券が米国AI大手アンソロピックのIPO株申込受付を開始
 ・OpenAIをテーマにした映画『Artificial』が劇場公開へ</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>映画『ゴジラ-0.0』記録的ヒット＆AIで激変する働き方と海外最新トレンド</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・映画『ゴジラ-0.0』が初日実写映画歴代1位のロケットスタート
-・AI侵入テストツール「ARTEX」の悪用事例とセキュリティ対策
-・Claude Codeを相棒に減量？個人向けAIエージェントの可能性
-・沖縄のパームロイヤルホテルが「AIトラベル」提携で業務効率化
-・【海外ポッドキャスト】『Deep Dive AI』に学ぶ「自動の意思決定」とルール作り</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261105_daily.mp3" length="9169580" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261105_daily</guid>
-      <pubDate>Thu, 05 Nov 2026 06:28:31 +0900</pubDate>
-      <itunes:duration>09:33</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・映画『ゴジラ-0.0』が初日実写映画歴代1位のロケットスタート
-・AI侵入テストツール「ARTEX」の悪用事例とセキュリティ対策
-・Claude Codeを相棒に減量？個人向けAIエージェントの可能性
-・沖縄のパームロイヤルホテルが「AIトラベル」提携で業務効率化
-・【海外ポッドキャスト】『Deep Dive AI』に学ぶ「自動の意思決定」とルール作り</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
