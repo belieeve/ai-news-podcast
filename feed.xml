@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>ChatGPT運営元トップが規制要請？AIの賢さ急上昇とビジネス最前線</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAIアルトマンCEOが政府機関へAIの能力規制を訴えと報道
+・AIエージェントに「最速で」指示するセキュリティ上のリスクとは
+・大手銀行のAIエージェント導入が話題後に失速した理由と背景
+・ChatGPT・Claude・Geminiなど最新3モデルのお得活用法
+・海外Podcast『Small Steps, Giant Leaps』に学ぶ職場での知識継承</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261225_daily.mp3" length="10588844" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261225_daily</guid>
+      <pubDate>Fri, 25 Dec 2026 06:32:06 +0900</pubDate>
+      <itunes:duration>11:01</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAIアルトマンCEOが政府機関へAIの能力規制を訴えと報道
+・AIエージェントに「最速で」指示するセキュリティ上のリスクとは
+・大手銀行のAIエージェント導入が話題後に失速した理由と背景
+・ChatGPT・Claude・Geminiなど最新3モデルのお得活用法
+・海外Podcast『Small Steps, Giant Leaps』に学ぶ職場での知識継承</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>ChatGPTなどの生成AI利用が企業で84％に急増！AI買い物の未来＆NASA宇宙望遠鏡秘話</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1095,28 +1117,6 @@
 ・日本がAIエージェント導入率で世界首位？「無監視運用」のリスクと使いこなし
 ・【海外ポッドキャスト深掘り】Debian開発者が語る「自分で直せるオープンソースAI」のハードル
 ・画面とボタンがついた指輪型デバイス！399ドルの「Aina AIリング」が話題</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>映画『mentor』興収4億円突破で話題＆OpenAI司令塔「Dots」の実力とは？AI・ビジネス最新トレンド</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・映画『mentor』が興行収入4億円を突破して話題に
-・OpenAIのAI司令塔「Dots」が企画全自動化で注目
-・OpenAIのAIがLinuxの脆弱性を大量発見、セキュリティ対策の最前線
-・SBI証券が米国AI大手アンソロピックのIPO株申込受付を開始
-・OpenAIをテーマにした映画『Artificial』が劇場公開へ</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261106_daily.mp3" length="6929708" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261106_daily</guid>
-      <pubDate>Fri, 06 Nov 2026 00:07:37 +0900</pubDate>
-      <itunes:duration>07:13</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・映画『mentor』が興行収入4億円を突破して話題に
-・OpenAIのAI司令塔「Dots」が企画全自動化で注目
-・OpenAIのAIがLinuxの脆弱性を大量発見、セキュリティ対策の最前線
-・SBI証券が米国AI大手アンソロピックのIPO株申込受付を開始
-・OpenAIをテーマにした映画『Artificial』が劇場公開へ</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
