@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>MetaのAI『Muse』登場か＆地方でも生成AI利用率50％越えの衝撃トレンド</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・ノウンズ調査「地方36県で生成AIを週1回以上使う人が50％」の衝撃
+・OpenAIのエージェント機能に関する安全対策迂回報道と利用時の注意点
+・Metaが目指すパーソナルAIエージェント『Muse』の最新動向
+・映画『ちいかわ』が世界で大ヒットしているSNS起点マーケティング
+・海外ポッドキャスト深掘り『Houston We Have a Podcast』NASA国立研究所の15年</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261226_daily.mp3" length="12218156" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261226_daily</guid>
+      <pubDate>Sat, 26 Dec 2026 06:32:19 +0900</pubDate>
+      <itunes:duration>12:43</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・ノウンズ調査「地方36県で生成AIを週1回以上使う人が50％」の衝撃
+・OpenAIのエージェント機能に関する安全対策迂回報道と利用時の注意点
+・Metaが目指すパーソナルAIエージェント『Muse』の最新動向
+・映画『ちいかわ』が世界で大ヒットしているSNS起点マーケティング
+・海外ポッドキャスト深掘り『Houston We Have a Podcast』NASA国立研究所の15年</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>ChatGPT運営元トップが規制要請？AIの賢さ急上昇とビジネス最前線</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1095,28 +1117,6 @@
 ・OpenAIが脆弱性調査でHacktronと提携！AIを使うときのセキュリティ注意点
 ・Cloudflareが警告する「AIエージェントとWebサイトの負荷問題」とは？
 ・【海外Podcasts】NASAの超高速衝突ラボに学ぶ「派手な現場を予定どおり終わらせる技術」</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>トイ・ストーリー30年で経済効果7.5兆円超え＆OpenAIの最新セキュリティAI報道を毎朝チェック！</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・『トイ・ストーリー』30年で経済効果500億ドル超！映画を飛び越えた巨大市場の秘密
-・OpenAIが「GPT-6 Cyber」発表と報道、サイバー攻撃対策とセキュリティの注意点
-・日本がAIエージェント導入率で世界首位？「無監視運用」のリスクと使いこなし
-・【海外ポッドキャスト深掘り】Debian開発者が語る「自分で直せるオープンソースAI」のハードル
-・画面とボタンがついた指輪型デバイス！399ドルの「Aina AIリング」が話題</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261106_daily2.mp3" length="13340204" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261106_daily2</guid>
-      <pubDate>Fri, 06 Nov 2026 08:24:16 +0900</pubDate>
-      <itunes:duration>13:53</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・『トイ・ストーリー』30年で経済効果500億ドル超！映画を飛び越えた巨大市場の秘密
-・OpenAIが「GPT-6 Cyber」発表と報道、サイバー攻撃対策とセキュリティの注意点
-・日本がAIエージェント導入率で世界首位？「無監視運用」のリスクと使いこなし
-・【海外ポッドキャスト深掘り】Debian開発者が語る「自分で直せるオープンソースAI」のハードル
-・画面とボタンがついた指輪型デバイス！399ドルの「Aina AIリング」が話題</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
