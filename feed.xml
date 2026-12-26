@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>ChatGPT構文がZ世代で大バズり＆Claude 5.6登場！毎朝10分の最新トレンド</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Claude 5.6発表とMeta「Muse Network」の始動
+・AIエージェントを悪用したサイバー攻撃の自動化レポート
+・OpenAIが日本国内でAIハードウェア向け採用を開始か
+・Z世代でトレンド化する「ChatGPT構文」の言葉遊び
+・【海外ポッドキャスト】NASAのロマン宇宙望遠鏡が狙う「予期せぬ発見」</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261227_daily.mp3" length="12014636" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261227_daily</guid>
+      <pubDate>Sun, 27 Dec 2026 06:32:11 +0900</pubDate>
+      <itunes:duration>12:30</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Claude 5.6発表とMeta「Muse Network」の始動
+・AIエージェントを悪用したサイバー攻撃の自動化レポート
+・OpenAIが日本国内でAIハードウェア向け採用を開始か
+・Z世代でトレンド化する「ChatGPT構文」の言葉遊び
+・【海外ポッドキャスト】NASAのロマン宇宙望遠鏡が狙う「予期せぬ発見」</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>MetaのAI『Muse』登場か＆地方でも生成AI利用率50％越えの衝撃トレンド</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1095,28 +1117,6 @@
 ・Bluetooth SIGが通信速度最大7.5Mbpsの新規格「High Data Throughput」の採択を発表
 ・OpenAIの大規模アカウント停止やChatGPT Classicデスクトップアプリの提供終了予告
 ・【海外ポッドキャスト深掘り】『Brain Science』に学ぶ、意志力に頼らず習慣を変える「真ん中置き換え術」</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>SimejiとGoogleがコラボ！スマホのトレンドからOpenAIの課金見直し噂まで毎朝まとめ</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・SimejiとGoogleのコラボイベント開催でZ世代のトレンドが話題に
-・OpenAIのサム・アルトマン氏が語る「トークン課金廃止」の噂と背景
-・OpenAIが脆弱性調査でHacktronと提携！AIを使うときのセキュリティ注意点
-・Cloudflareが警告する「AIエージェントとWebサイトの負荷問題」とは？
-・【海外Podcasts】NASAの超高速衝突ラボに学ぶ「派手な現場を予定どおり終わらせる技術」</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261107_daily.mp3" length="11500460" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261107_daily</guid>
-      <pubDate>Sat, 07 Nov 2026 06:32:08 +0900</pubDate>
-      <itunes:duration>11:58</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・SimejiとGoogleのコラボイベント開催でZ世代のトレンドが話題に
-・OpenAIのサム・アルトマン氏が語る「トークン課金廃止」の噂と背景
-・OpenAIが脆弱性調査でHacktronと提携！AIを使うときのセキュリティ注意点
-・Cloudflareが警告する「AIエージェントとWebサイトの負荷問題」とは？
-・【海外Podcasts】NASAの超高速衝突ラボに学ぶ「派手な現場を予定どおり終わらせる技術」</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
