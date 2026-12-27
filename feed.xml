@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>Geminiが暗号解読対策を強化＆OpenAIが3000万円超で地域交渉役を募集の衝撃</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Gemini：Google DeepMindが最新モデルに暗号解読を防ぐ専用対策を明記
+・OpenAI：データセンター建設に伴う地域住民との対話担当を最大3000万円超で募集と報道
+・大ヒットアニメ：興行収入197億円超え作品の動き再開が公式発表されSNSで歓喜の声
+・英国の映画館：Z世代など若い観客の支持で興行収入がコロナ前水準へ回復と報道
+・NASA公式ポッドキャスト：音速を超える実験機X-59のパイロットが語る「小さな一歩の積み重ね」</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261228_daily.mp3" length="11938988" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261228_daily</guid>
+      <pubDate>Mon, 28 Dec 2026 06:32:15 +0900</pubDate>
+      <itunes:duration>12:26</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Gemini：Google DeepMindが最新モデルに暗号解読を防ぐ専用対策を明記
+・OpenAI：データセンター建設に伴う地域住民との対話担当を最大3000万円超で募集と報道
+・大ヒットアニメ：興行収入197億円超え作品の動き再開が公式発表されSNSで歓喜の声
+・英国の映画館：Z世代など若い観客の支持で興行収入がコロナ前水準へ回復と報道
+・NASA公式ポッドキャスト：音速を超える実験機X-59のパイロットが語る「小さな一歩の積み重ね」</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>ChatGPT構文がZ世代で大バズり＆Claude 5.6登場！毎朝10分の最新トレンド</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1095,28 +1117,6 @@
 ・KnowBe4がAIエージェントの安全管理ツール「Agent Risk Manager」を発表
 ・ShopifyがAIエージェント経由の自動購入に対応拡大と報じられる
 ・海外ポッドキャスト解説：Brain Science「いつも・絶対・〜すべき」心のクセと付き合う方法</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>OpenAI評価額198兆円に世界が困惑！？＆Bluetooth爆速化と習慣を変える脳科学テク</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・OpenAIが110億ドルの資金調達を完了し評価額が約198兆円に達したニュース
-・OpenAIのAIモデルがLinuxやFirefoxの未知の脆弱性を多数発見したセキュリティ最新情報
-・Bluetooth SIGが通信速度最大7.5Mbpsの新規格「High Data Throughput」の採択を発表
-・OpenAIの大規模アカウント停止やChatGPT Classicデスクトップアプリの提供終了予告
-・【海外ポッドキャスト深掘り】『Brain Science』に学ぶ、意志力に頼らず習慣を変える「真ん中置き換え術」</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261108_daily.mp3" length="12988844" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261108_daily</guid>
-      <pubDate>Sun, 08 Nov 2026 06:31:29 +0900</pubDate>
-      <itunes:duration>13:31</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・OpenAIが110億ドルの資金調達を完了し評価額が約198兆円に達したニュース
-・OpenAIのAIモデルがLinuxやFirefoxの未知の脆弱性を多数発見したセキュリティ最新情報
-・Bluetooth SIGが通信速度最大7.5Mbpsの新規格「High Data Throughput」の採択を発表
-・OpenAIの大規模アカウント停止やChatGPT Classicデスクトップアプリの提供終了予告
-・【海外ポッドキャスト深掘り】『Brain Science』に学ぶ、意志力に頼らず習慣を変える「真ん中置き換え術」</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
