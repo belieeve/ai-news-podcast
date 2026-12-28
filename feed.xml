@@ -22,6 +22,26 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>ChatGPTのOpenAIが実店舗？年俸7000万で人材募集＆Netflix一気見作品</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAIが実店舗事業を担う人材を募集、最高年俸7000万円超で話題に
+・マイクロソフトの脆弱性を狙うAIエージェント攻撃、公表から1日で発生か
+・300人が選ぶ年末年始に一気見したいNetflix作品ランキング
+・海外ポッドキャスト深掘り：NASAの宇宙望遠鏡開発と試運転できない現場のリアル</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261229_daily.mp3" length="9778604" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261229_daily</guid>
+      <pubDate>Tue, 29 Dec 2026 06:32:21 +0900</pubDate>
+      <itunes:duration>10:11</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・OpenAIが実店舗事業を担う人材を募集、最高年俸7000万円超で話題に
+・マイクロソフトの脆弱性を狙うAIエージェント攻撃、公表から1日で発生か
+・300人が選ぶ年末年始に一気見したいNetflix作品ランキング
+・海外ポッドキャスト深掘り：NASAの宇宙望遠鏡開発と試運転できない現場のリアル</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>Geminiが暗号解読対策を強化＆OpenAIが3000万円超で地域交渉役を募集の衝撃</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1095,28 +1115,6 @@
 ・Microsoftが警告するAI時代の「パッチギャップ」とセキュリティ対策
 ・ストリートウェア小売が仕掛けるAIエージェント時代の年末商戦戦略
 ・海外ポッドキャスト『Brain Science』に学ぶ注意力と集中力の高め方</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>ゴジラ全米1位＆Alexa＋日本上陸！Shopify最新AIと心のクセ対処法</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・ゴジラ映画が北米で初日興行収入首位を記録！日本実写の歴史的ヒット
-・Amazonが日本で「Alexa＋」を提供開始と報道、AIエージェント競争が激化
-・KnowBe4がAIエージェントの安全管理ツール「Agent Risk Manager」を発表
-・ShopifyがAIエージェント経由の自動購入に対応拡大と報じられる
-・海外ポッドキャスト解説：Brain Science「いつも・絶対・〜すべき」心のクセと付き合う方法</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261109_daily.mp3" length="15275180" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261109_daily</guid>
-      <pubDate>Mon, 09 Nov 2026 06:31:31 +0900</pubDate>
-      <itunes:duration>15:54</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・ゴジラ映画が北米で初日興行収入首位を記録！日本実写の歴史的ヒット
-・Amazonが日本で「Alexa＋」を提供開始と報道、AIエージェント競争が激化
-・KnowBe4がAIエージェントの安全管理ツール「Agent Risk Manager」を発表
-・ShopifyがAIエージェント経由の自動購入に対応拡大と報じられる
-・海外ポッドキャスト解説：Brain Science「いつも・絶対・〜すべき」心のクセと付き合う方法</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
