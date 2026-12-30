@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>Geminiのコード流出報道＆Claude規約変更！韓国で話題のAI電話「切ってOK」ってマ？</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Geminiのテスト環境へのサイバー攻撃と一部コード持ち出し報道の真相
+・AnthropicがClaudeでデータ30日保持を義務付け？企業のセキュリティ対策
+・Amazon BedrockとMCPサーバー活用でSQL不要のデータ照会を実現した物流事例
+・NaverやKakaoも注目の韓国でAI電話代行アプリ爆増＆政府が「切ってOK」ガイドライン発出
+・WIREDで話題！AIエージェントは指示出し時に「褒めて伸ばす」と精度が上がる説</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261231_daily.mp3" length="10889132" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20261231_daily</guid>
+      <pubDate>Thu, 31 Dec 2026 08:38:18 +0900</pubDate>
+      <itunes:duration>11:20</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Geminiのテスト環境へのサイバー攻撃と一部コード持ち出し報道の真相
+・AnthropicがClaudeでデータ30日保持を義務付け？企業のセキュリティ対策
+・Amazon BedrockとMCPサーバー活用でSQL不要のデータ照会を実現した物流事例
+・NaverやKakaoも注目の韓国でAI電話代行アプリ爆増＆政府が「切ってOK」ガイドライン発出
+・WIREDで話題！AIエージェントは指示出し時に「褒めて伸ばす」と精度が上がる説</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>Gemini 4のコード流出報道で衝撃！＆無料のGrok Uni登場【朝アゲ】</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1093,28 +1115,6 @@
 ・United Airlinesが無許可のAIエージェントによる旅行予約を禁止と報道
 ・Anthropicが「Claude Sheets」「Whiteboards」などを発表と報道
 ・海外ポッドキャスト『Small Steps, Giant Leaps』：NASAのスーパーコンピューター活用と仕事術</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>ChatGPTで旅行予約まで完結？OpenAI買収と最新AIトレンド</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・ChatGPTを開発するOpenAIが旅行AI「Odessia」を買収と報道
-・ChatGPTロックダウンモードの脆弱性に関するセキュリティ報告
-・AIエージェントによるEC購買代行がもたらすビジネスの変化
-・AnthropicのIPO報道とClaudeの表計算・会議新機能
-・海外ポッドキャスト『Brain Science』に学ぶ「選択疲れ」の解消法</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261111_daily.mp3" length="11109164" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261111_daily</guid>
-      <pubDate>Wed, 11 Nov 2026 06:32:02 +0900</pubDate>
-      <itunes:duration>11:34</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・ChatGPTを開発するOpenAIが旅行AI「Odessia」を買収と報道
-・ChatGPTロックダウンモードの脆弱性に関するセキュリティ報告
-・AIエージェントによるEC購買代行がもたらすビジネスの変化
-・AnthropicのIPO報道とClaudeの表計算・会議新機能
-・海外ポッドキャスト『Brain Science』に学ぶ「選択疲れ」の解消法</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
