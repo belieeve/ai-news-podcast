@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>Geminiの内部コード流出報道！Googleのセキュリティ動向と東京海上・大和証券の2027年AI戦略</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Geminiのソースコード外部流出が報道、ユーザーデータへの影響とセキュリティ対策
+・東京海上が2027年にも顧客や代理店対応へAIエージェント導入を目指す報道
+・Grok 5のベータ版が一部公開、マスク氏主張の最新AIモデル動向
+・大和証券グループの2027年戦略、国債トークン化や暗号資産ETFの展開
+・AIエージェントを活用した論文執筆事例と個人の仕事への落とし込み</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20270101_daily.mp3" length="9755948" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20270101_daily</guid>
+      <pubDate>Fri, 01 Jan 2027 06:32:31 +0900</pubDate>
+      <itunes:duration>10:09</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Geminiのソースコード外部流出が報道、ユーザーデータへの影響とセキュリティ対策
+・東京海上が2027年にも顧客や代理店対応へAIエージェント導入を目指す報道
+・Grok 5のベータ版が一部公開、マスク氏主張の最新AIモデル動向
+・大和証券グループの2027年戦略、国債トークン化や暗号資産ETFの展開
+・AIエージェントを活用した論文執筆事例と個人の仕事への落とし込み</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>Geminiのコード流出報道＆Claude規約変更！韓国で話題のAI電話「切ってOK」ってマ？</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1093,28 +1115,6 @@
 ・MAGP ETF登場：OpenAIやSpaceXがマグ・セブン枠に組み入れ
 ・台湾で議論勃発：AIエージェントの自動注文ルール策定へ
 ・海外Podcast深掘り：Brain Science #16に学ぶ「心の枠組み」と頭の書き出し習慣</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>名探偵コナンの歴代主題歌ランキングが話題！AI攻撃の最新セキュリティとNASAの supercomputer思考法まで解説</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・アニメ「名探偵コナン」歴代OP・EDランキング
-・漁師が副業でサイバー攻撃？AIで攻撃コスト低下の報道
-・United Airlinesが無許可のAIエージェントによる旅行予約を禁止と報道
-・Anthropicが「Claude Sheets」「Whiteboards」などを発表と報道
-・海外ポッドキャスト『Small Steps, Giant Leaps』：NASAのスーパーコンピューター活用と仕事術</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261112_daily.mp3" length="12303020" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261112_daily</guid>
-      <pubDate>Thu, 12 Nov 2026 06:32:00 +0900</pubDate>
-      <itunes:duration>12:48</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・アニメ「名探偵コナン」歴代OP・EDランキング
-・漁師が副業でサイバー攻撃？AIで攻撃コスト低下の報道
-・United Airlinesが無許可のAIエージェントによる旅行予約を禁止と報道
-・Anthropicが「Claude Sheets」「Whiteboards」などを発表と報道
-・海外ポッドキャスト『Small Steps, Giant Leaps』：NASAのスーパーコンピューター活用と仕事術</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
