@@ -22,6 +22,28 @@
       <link>https://belieeve.github.io/ai-news-podcast</link>
     </image>
     <item>
+      <title>ChatGPTやGoogleのAI最新事情から映画『国宝』・Netflix話題作まで毎朝まとめ</title>
+      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Googleの新規コード75％がAI生成という驚きの現実
+・ChatGPTデスクトップアプリ修正バグとClaudeのデータ誤送信
+・5秒の録音で声を再現する軽量音声AI「NeuTTS Mini 1」
+・映画『国宝』地上波初放送で原作ファンも大盛り上がりの理由
+・Netflix独占配信の注目作！2026年年末年始に見たい話題作5選</description>
+      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20270102_daily.mp3" length="8196140" type="audio/mpeg" />
+      <guid isPermaLink="false">episode_20270102_daily</guid>
+      <pubDate>Sat, 02 Jan 2027 11:12:26 +0900</pubDate>
+      <itunes:duration>08:32</itunes:duration>
+      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
+今日のトピック：
+・Googleの新規コード75％がAI生成という驚きの現実
+・ChatGPTデスクトップアプリ修正バグとClaudeのデータ誤送信
+・5秒の録音で声を再現する軽量音声AI「NeuTTS Mini 1」
+・映画『国宝』地上波初放送で原作ファンも大盛り上がりの理由
+・Netflix独占配信の注目作！2026年年末年始に見たい話題作5選</itunes:summary>
+      <itunes:episode>51</itunes:episode>
+    </item>
+    <item>
       <title>Geminiの内部コード流出報道！Googleのセキュリティ動向と東京海上・大和証券の2027年AI戦略</title>
       <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
 今日のトピック：
@@ -1093,28 +1115,6 @@
 ・OpenAIがAIエージェントの決済機能「ChatGPT Wallet」を発表
 ・生成AIの爆発的普及でアナログな「磁気テープ」の需要が急再燃
 ・【海外ポッドキャスト】NASA宇宙飛行士選考の裏側に学ぶ「最後に見られる人柄」</itunes:summary>
-      <itunes:episode>51</itunes:episode>
-    </item>
-    <item>
-      <title>ChatGPT広告で赤字？OpenAI収益10億ドルの裏側＆MAGP ETF爆誕</title>
-      <description>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・ChatGPT Adsの9ヶ月目の成績表：10億ドル突破も半数以上が赤字報道
-・OpenAIが児童のAI安全研究に200万ドル拠出方針
-・MAGP ETF登場：OpenAIやSpaceXがマグ・セブン枠に組み入れ
-・台湾で議論勃発：AIエージェントの自動注文ルール策定へ
-・海外Podcast深掘り：Brain Science #16に学ぶ「心の枠組み」と頭の書き出し習慣</description>
-      <enclosure url="https://belieeve.github.io/ai-news-podcast/episodes/episode_20261113_daily.mp3" length="11727404" type="audio/mpeg" />
-      <guid isPermaLink="false">episode_20261113_daily</guid>
-      <pubDate>Fri, 13 Nov 2026 06:32:06 +0900</pubDate>
-      <itunes:duration>12:12</itunes:duration>
-      <itunes:summary>AIを軸に、ビジネス・エンタメ・SNSのバズまで、今日話題のトレンドをまとめてお届けします。
-今日のトピック：
-・ChatGPT Adsの9ヶ月目の成績表：10億ドル突破も半数以上が赤字報道
-・OpenAIが児童のAI安全研究に200万ドル拠出方針
-・MAGP ETF登場：OpenAIやSpaceXがマグ・セブン枠に組み入れ
-・台湾で議論勃発：AIエージェントの自動注文ルール策定へ
-・海外Podcast深掘り：Brain Science #16に学ぶ「心の枠組み」と頭の書き出し習慣</itunes:summary>
       <itunes:episode>51</itunes:episode>
     </item>
   </channel>
